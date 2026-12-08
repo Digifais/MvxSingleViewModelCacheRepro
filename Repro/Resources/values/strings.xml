@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="first_title">First activity</string>
+    <string name="first_open_second">Open second activity</string>
+    <string name="second_title">Second activity</string>
+    <string name="second_hint">Press Home, then Back as described in the README.</string>
+</resources>
